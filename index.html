@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced Image Gallery</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <h1>Image Gallery with Upload + Lightbox + Filters</h1>
+
+    <div class="upload-box">
+        <input type="file" id="fileInput" multiple accept="image/*">
+        <select id="categorySelect"
+            style="padding:10px;border-radius:6px;background:#161b22;border:1px solid #30363d;color:#fff;">
+            <option value="nature">Nature</option>
+            <option value="animals">Animals</option>
+            <option value="city">City</option>
+            <option value="custom" selected>Custom</option>
+        </select>
+    </div>
+
+    <div class="filters">
+        <button onclick="applyFilter('all')">All</button>
+        <button onclick="applyFilter('nature')">Nature</button>
+        <button onclick="applyFilter('animals')">Animals</button>
+        <button onclick="applyFilter('city')">City</button>
+    </div>
+
+    <div class="gallery" id="gallery"></div>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <img id="lightImg" src="" alt="">
+        <div class="controls">
+            <button onclick="prevImg()">Prev</button>
+            <button onclick="nextImg()">Next</button>
+            <button onclick="closeLightbox()">Close</button>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
